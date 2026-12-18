@@ -1,0 +1,6 @@
+# Demo app and webcam script (Python 3.11)
+streamlit==1.68.0
+opencv-python-headless==4.14.0.94   # OpenCV 5 removed the Haar-cascade face detector used here
+onnxruntime==1.32.0
+numpy==2.4.6
+pandas==3.1.2

@@ -1,0 +1,7 @@
+# For running webcam.py on your own computer (needs OpenCV with window support).
+# Use this INSTEAD of requirements.txt, in a fresh environment:  pip install -r requirements-local.txt
+streamlit==1.68.0
+opencv-python==4.14.0.94
+onnxruntime==1.32.0
+numpy==2.4.6
+pandas==3.1.2
