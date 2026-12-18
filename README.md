@@ -3,7 +3,9 @@
 Detect faces in a photo, webcam stream or video and label each one with one of seven emotions:
 😠 angry · 🤢 disgust · 😨 fear · 😄 happy · 😢 sad · 😲 surprise · 😐 neutral.
 
-**▶ Live demo:** *(link added after deployment)*. Upload a photo or take one with your camera.
+[![Open the live demo](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://facials-emotion-recognition.streamlit.app/)
+
+**▶ Live demo: [facials-emotion-recognition.streamlit.app](https://facials-emotion-recognition.streamlit.app/)**. Upload a photo or take one with your camera.
 
 ## How it works
 1. **Face detection:** OpenCV's Haar-cascade detector finds each face in the image.
